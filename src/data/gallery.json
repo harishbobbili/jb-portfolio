@@ -1,0 +1,17 @@
+{
+  "images": [
+    { "id": 1, "src": "images/photo-1.jpg", "category": "Events", "title": "Petal Serenade" },
+    { "id": 2, "src": "images/photo-2.jpg", "category": "Events", "title": "Mystic Vows" },
+    { "id": 3, "src": "images/photo-3.jpg", "category": "Portrait", "title": "Soul Connection" },
+    { "id": 4, "src": "images/photo-4.jpg", "category": "Events", "title": "Festive Rhythms" },
+    { "id": 5, "src": "images/photo-5.jpg", "category": "Editorial", "title": "Architectural Dusk" },
+    { "id": 6, "src": "images/photo-6.jpg", "category": "Events", "title": "Celestial Spark" },
+    { "id": 7, "src": "images/photo-7.jpg", "category": "Portrait", "title": "Golden Hour Smile" },
+    { "id": 8, "src": "images/photo-8.jpg", "category": "Events", "title": "Grand Entrance" },
+    { "id": 9, "src": "images/photo-9.jpg", "category": "Editorial", "title": "Reflective Grandeur" },
+    { "id": 10, "src": "images/photo-10.jpg", "category": "Portrait", "title": "Reflections of Grace" },
+    { "id": 11, "src": "images/photo-11.jpg", "category": "Events", "title": "Eternal Bloom" },
+    { "id": 12, "src": "images/photo-12.jpg", "category": "Events", "title": "Royal Archway" },
+    { "id": 13, "src": "images/photo-13.jpg", "category": "Portrait", "title": "The Classic Gentleman" }
+  ]
+}
